@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Doni - Full-Stack Web Developer">
+  <defs>
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="898" height="248" rx="14" />
+    </clipPath>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="45%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dot-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#57606A" />
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="898" height="248" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5" />
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Top Accent Bar -->
+    <rect x="1" y="1" width="898" height="3" fill="url(#accent-bar)" />
+    <!-- Top-Right Subtle Dot Grid -->
+    <rect x="520" y="16" width="360" height="128" fill="url(#dot-grid)" opacity="0.22" />
+  </g>
+
+  <!-- Architectural Corner Registration Marks -->
+  <g stroke="#57606A" stroke-width="1" opacity="0.35">
+    <path d="M14 18 H22 M18 14 V22" />
+    <path d="M878 18 H886 M882 14 V22" />
+    <path d="M14 232 H22 M18 228 V236" />
+    <path d="M878 232 H886 M882 228 V236" />
+  </g>
+
+  <!-- Left Column: Identity -->
+  <g>
+    <!-- Status Chip -->
+    <rect x="40" y="34" width="176" height="26" rx="13" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+    <circle class="pulse-dot" cx="56" cy="47" r="4" fill="#059669" />
+    <text x="68" y="51" class="mono" font-size="11.5" fill="#1F2328">~/doninur5 · active</text>
+
+    <!-- Heading & Role -->
+    <text x="40" y="114" class="sans" font-size="42" font-weight="700" fill="#1F2328" letter-spacing="-0.5">Hi, I'm Doni<tspan fill="#059669">.</tspan></text>
+    <text x="40" y="146" class="sans" font-size="18" font-weight="600" fill="#059669">Full-Stack Web Developer</text>
+    <text x="40" y="174" class="sans" font-size="13" fill="#57606A">PHP / Laravel · TypeScript · React / Next.js / Vue</text>
+
+    <!-- Architectural Tag Pills -->
+    <g class="mono" font-size="11" fill="#1F2328" text-anchor="middle">
+      <rect x="40" y="196" width="96" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+      <text x="88" y="212">Backend APIs</text>
+
+      <rect x="144" y="196" width="90" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+      <text x="189" y="212">Frontend UI</text>
+
+      <rect x="242" y="196" width="84" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+      <text x="284" y="212">Databases</text>
+
+      <rect x="334" y="196" width="108" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+      <text x="388" y="212">Docker &amp; Linux</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Code Window Card -->
+  <g>
+    <rect x="478" y="34" width="382" height="186" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+    <line x1="478" y1="62" x2="860" y2="62" stroke="#D0D7DE" stroke-width="1" />
+    <circle cx="496" cy="48" r="4" fill="#D97706" opacity="0.85" />
+    <circle cx="510" cy="48" r="4" fill="#059669" opacity="0.85" />
+    <circle cx="524" cy="48" r="4" fill="#57606A" opacity="0.4" />
+    <text x="844" y="52" class="mono" font-size="11" fill="#57606A" text-anchor="end">profile.ts</text>
+
+    <!-- Syntax Highlighted Code -->
+    <g class="mono" font-size="12">
+      <text x="496" y="86"><tspan fill="#0550AE">const</tspan><tspan fill="#1F2328"> developer = {</tspan></text>
+      <text x="510" y="106"><tspan fill="#57606A">handle:</tspan><tspan fill="#059669"> "doninur5"</tspan><tspan fill="#1F2328">,</tspan></text>
+      <text x="510" y="126"><tspan fill="#57606A">backend:</tspan><tspan fill="#1F2328"> [</tspan><tspan fill="#D97706">"Laravel"</tspan><tspan fill="#1F2328">, </tspan><tspan fill="#D97706">"Node.js"</tspan><tspan fill="#1F2328">],</tspan></text>
+      <text x="510" y="146"><tspan fill="#57606A">frontend:</tspan><tspan fill="#1F2328"> [</tspan><tspan fill="#D97706">"React"</tspan><tspan fill="#1F2328">, </tspan><tspan fill="#D97706">"Next.js"</tspan><tspan fill="#1F2328">, </tspan><tspan fill="#D97706">"Vue"</tspan><tspan fill="#1F2328">],</tspan></text>
+      <text x="510" y="166"><tspan fill="#57606A">db:</tspan><tspan fill="#1F2328"> [</tspan><tspan fill="#D97706">"MySQL"</tspan><tspan fill="#1F2328">, </tspan><tspan fill="#D97706">"PostgreSQL"</tspan><tspan fill="#1F2328">],</tspan></text>
+      <text x="510" y="186"><tspan fill="#57606A">ops:</tspan><tspan fill="#1F2328"> [</tspan><tspan fill="#D97706">"Docker"</tspan><tspan fill="#1F2328">, </tspan><tspan fill="#D97706">"Linux"</tspan><tspan fill="#1F2328">, </tspan><tspan fill="#D97706">"Git"</tspan><tspan fill="#1F2328">]</tspan></text>
+      <text x="496" y="206" fill="#1F2328">};</text>
+      <rect class="cursor" x="516" y="195" width="7" height="13" rx="1" fill="#059669" />
+    </g>
+  </g>
+</svg>
