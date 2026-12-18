@@ -76,6 +76,8 @@ Full-Stack Web Developer building web applications from relational database sche
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,nodejs,express&amp;theme=light" />
         <img alt="PHP, Laravel, Node.js, Express" src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&amp;theme=dark" />
       </picture>
+      <br /><br />
+      <code>PHP</code> <code>Laravel</code> <code>Node.js</code> <code>Express</code>
     </td>
     <td align="center" width="50%">
       <strong>Frontend</strong><br /><br />
@@ -84,6 +86,8 @@ Full-Stack Web Developer building web applications from relational database sche
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,tailwind,bootstrap&amp;theme=light" />
         <img alt="JavaScript, TypeScript, React, Next.js, Vue, Tailwind CSS, Bootstrap" src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,tailwind,bootstrap&amp;theme=dark" />
       </picture>
+      <br /><br />
+      <code>JavaScript</code> <code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Vue</code> <code>Tailwind CSS</code> <code>Bootstrap</code>
     </td>
   </tr>
   <tr>
@@ -94,6 +98,8 @@ Full-Stack Web Developer building web applications from relational database sche
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,postgres&amp;theme=light" />
         <img alt="MySQL, PostgreSQL" src="https://skillicons.dev/icons?i=mysql,postgres&amp;theme=dark" />
       </picture>
+      <br /><br />
+      <code>MySQL</code> <code>PostgreSQL</code>
     </td>
     <td align="center" width="50%">
       <strong>Environment &amp; Tools</strong><br /><br />
@@ -102,25 +108,11 @@ Full-Stack Web Developer building web applications from relational database sche
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,linux,git&amp;theme=light" />
         <img alt="Docker, Linux, Git" src="https://skillicons.dev/icons?i=docker,linux,git&amp;theme=dark" />
       </picture>
+      <br /><br />
+      <code>Docker</code> <code>Linux</code> <code>Git</code>
     </td>
   </tr>
 </table>
-
-## GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=doninur5&amp;show_icons=true&amp;hide_border=false&amp;bg_color=0D1117&amp;title_color=10B981&amp;icon_color=F59E0B&amp;text_color=F0F6FC&amp;border_color=30363D&amp;border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=doninur5&amp;show_icons=true&amp;hide_border=false&amp;bg_color=FFFFFF&amp;title_color=059669&amp;icon_color=D97706&amp;text_color=1F2328&amp;border_color=D0D7DE&amp;border_radius=10" />
-    <img alt="doninur5 GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=doninur5&amp;show_icons=true&amp;hide_border=false&amp;bg_color=0D1117&amp;title_color=10B981&amp;icon_color=F59E0B&amp;text_color=F0F6FC&amp;border_color=30363D&amp;border_radius=10" height="165" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=doninur5&amp;hide_border=false&amp;background=0D1117&amp;border=30363D&amp;border_radius=10&amp;ring=10B981&amp;fire=F59E0B&amp;currStreakLabel=10B981&amp;sideLabels=8B949E&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;dates=8B949E&amp;stroke=30363D" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=doninur5&amp;hide_border=false&amp;background=FFFFFF&amp;border=D0D7DE&amp;border_radius=10&amp;ring=059669&amp;fire=D97706&amp;currStreakLabel=059669&amp;sideLabels=57606A&amp;currStreakNum=1F2328&amp;sideNums=1F2328&amp;dates=57606A&amp;stroke=D0D7DE" />
-    <img alt="doninur5 Contribution Streak" src="https://streak-stats.demolab.com?user=doninur5&amp;hide_border=false&amp;background=0D1117&amp;border=30363D&amp;border_radius=10&amp;ring=10B981&amp;fire=F59E0B&amp;currStreakLabel=10B981&amp;sideLabels=8B949E&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;dates=8B949E&amp;stroke=30363D" height="165" />
-  </picture>
-</p>
 
 <!--
 ## Featured Projects
